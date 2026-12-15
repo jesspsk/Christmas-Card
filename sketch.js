@@ -66,8 +66,22 @@ async function setup(){
 function draw(){
     doneBtn.show()
     fill(242, 235, 225)
-    rect()
+    rect(302, 508, 185, 95)
     rect(300, 645, 527, 170)
+
+    fill(229, 111, 247);
+    rect(247, 527, 50, 30);
+    fill(100);
+    rect(247, 490, 50, 30);
+    fill(96, 191, 251);
+    rect(303, 527, 50, 30);
+    fill(124, 218, 24);
+    rect(360, 527, 50, 30);
+    fill(255);
+    rect(303, 490, 50, 30);
+    fill(253, 198, 65);
+    rect(360, 490, 50, 30);
+
     image(imgs.wreath, 37, 580, 527, 550);
     image(imgs.banner, 35, 610, 527, 550);
     image(imgs.gingerS, 37, 650, 527, 550);
